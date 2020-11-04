@@ -230,7 +230,7 @@ namespace ImGui
             ImGui::PopStyleColor();
 ```
 
-![](https://github.com/phicore/ImGuiStylingTricks/blob/main/ModalMessageBox/Step_6.png)
+![](https://github.com/phicore/ImGuiStylingTricks/blob/main/ModalMessageBox/Step_7.png)
 
 
 ## Step 7: Fonts
@@ -281,7 +281,6 @@ namespace ImGui
             ImGui::PopStyleColor();
 ```
 
-![](https://github.com/phicore/ImGuiStylingTricks/blob/main/ModalMessageBox/Step_7.png)
 ![](https://github.com/phicore/ImGuiStylingTricks/blob/main/ModalMessageBox/Step_8.png)
 
 ## Step 8 : making it act as a modal message box
