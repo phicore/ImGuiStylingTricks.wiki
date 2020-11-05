@@ -1,6 +1,6 @@
 ##  Would like to tweak the basic way to do modals to be able to reach something like this:
 
-![](https://github.com/phicore/ImGuiStylingTricks/blob/main/ModalMessageBox/Goal.png)*
+![](https://github.com/phicore/ImGuiStylingTricks/blob/main/ModalMessageBox/Goal.png)
 
 
 ##  Step 1: Out of box Dear ImGui
