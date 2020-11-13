@@ -1,4 +1,5 @@
 Welcome to the ImGuiStylingTricks wiki!
 
 
-Choose a subject on the right side
+
+[- Custom message box](https://github.com/phicore/ImGuiStylingTricks/wiki/Custom-MessageBox)
